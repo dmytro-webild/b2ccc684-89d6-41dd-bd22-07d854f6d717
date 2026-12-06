@@ -6,6 +6,7 @@ import TestimonialRingQuotes from "@/components/sections/testimonial/Testimonial
 import FaqRippleAccordion from "@/components/sections/faq/FaqRippleAccordion";
 import ContactRingForm from "@/components/sections/contact/ContactRingForm";
 import LoaderRingCounter from "@/components/loaders/LoaderRingCounter";
+import LiquidGlassCarouselSection from "@/components/sections/gallery/LiquidGlassCarouselSection";
 
 export default function HomePage() {
   return (
@@ -158,6 +159,15 @@ export default function HomePage() {
               description: "Lightweight dip powder for lasting strength."
             }
           ]}
+        />
+      </div>
+
+      <div id="gallery" data-webild-section="LiquidGlassCarouselSection" data-webild-section-id="LiquidGlassCarouselSection-1" data-section="gallery">
+        <LiquidGlassCarouselSection
+          tag="Salon Showcase"
+          title="Crafted with attention"
+          titleDim="to detail"
+          description="Slide through our showcase of manicures, custom ombré art, long-lasting acrylics, and relaxing spa pedicures."
         />
       </div>
 

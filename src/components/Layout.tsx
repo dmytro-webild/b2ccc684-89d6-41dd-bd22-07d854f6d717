@@ -14,6 +14,10 @@ export default function Layout() {
               href: "#highlights"
             },
             {
+              name: "Gallery",
+              href: "#gallery"
+            },
+            {
               name: "Pricing",
               href: "#pricing"
             },
@@ -70,6 +74,10 @@ export default function Layout() {
             {
               title: "Explore",
               links: [
+                {
+                  text: "Salon Gallery",
+                  href: "#gallery"
+                },
                 {
                   text: "Meet the Team",
                   href: "#team"
