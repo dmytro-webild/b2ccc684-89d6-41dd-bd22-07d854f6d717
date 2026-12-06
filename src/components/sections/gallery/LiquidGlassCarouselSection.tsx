@@ -1,9 +1,9 @@
-import PerspectiveTiles, { type PerspectiveTileItem, type PerspectiveTilesProps } from "@/components/showcase/PerspectiveTiles";
+import SpatialCardSlider, { type SpatialCardItem, type SpatialCardSliderProps } from "@/components/showcase/SpatialCardSlider";
 
-export type LiquidGlassItem = PerspectiveTileItem;
+export type LiquidGlassItem = SpatialCardItem;
 
-export type LiquidGlassCarouselSectionProps = PerspectiveTilesProps;
+export type LiquidGlassCarouselSectionProps = SpatialCardSliderProps;
 
 export default function LiquidGlassCarouselSection(props: LiquidGlassCarouselSectionProps) {
-  return <PerspectiveTiles {...props} />;
+  return <SpatialCardSlider {...props} />;
 }
